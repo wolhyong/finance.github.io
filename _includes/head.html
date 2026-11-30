@@ -4,12 +4,10 @@
 <meta name="color-scheme" content="light">
 {%- seo -%}
 {%- comment -%}
-  Search Console HTML 메타태그 소유권 확인.
-  _config.yml 의 google_site_verification 값이 있을 때만, 사이트 전체에서 이 한 곳에서만 출력합니다.
+  Search Console HTML 메타태그 소유권 확인은 위의 {% seo %} 태그가
+  _config.yml 의 google_site_verification 값을 읽어 한 번만 출력합니다.
+  여기서 다시 출력하면 메타태그가 중복되므로 이 파일에서는 넣지 않습니다.
 {%- endcomment -%}
-{%- if site.google_site_verification and site.google_site_verification != "" -%}
-<meta name="google-site-verification" content="{{ site.google_site_verification }}">
-{%- endif -%}
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
 <link rel="preconnect" href="https://www.googletagmanager.com">
