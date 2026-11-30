@@ -34,7 +34,7 @@ ga_measurement_id: "G-4KT97CKPWH"
 # ── Google Search Console 소유권 확인 ─────────
 # HTML 메타태그 방식의 content 값만 넣습니다.
 # (head.html 에서 한 번만 출력되어 jekyll-seo-tag 와 중복되지 않습니다)
-google_site_verification: ""
+google_site_verification: "6qLVvJxlCK6YUlrXPmv8B804b09exkynedu4zOR9kDc"
 
 # ── 빌드 설정 ─────────────────────────────────
 markdown: kramdown
