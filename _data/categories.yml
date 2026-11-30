@@ -1,0 +1,26 @@
+# 카테고리 정의 — 내비게이션·홈·카테고리 페이지가 모두 이 파일을 읽습니다.
+# 새 카테고리를 추가하려면 여기에 한 항목을 더하고, /category/<slug>/index.html 을 하나 더 만드세요.
+
+- name: "절세·연금"
+  slug: "tax-pension"
+  url: "/category/tax-pension/"
+  icon: "percent"
+  summary: "ISA·연금저축·IRP 세액공제와 절세 순서"
+
+- name: "정책금융"
+  slug: "policy-finance"
+  url: "/category/policy-finance/"
+  icon: "landmark"
+  summary: "청년·서민 금융상품과 정부 지원 제도"
+
+- name: "예적금·카드"
+  slug: "savings-cards"
+  url: "/category/savings-cards/"
+  icon: "coins"
+  summary: "금리 비교, 적금 계산, 카드 혜택 정리"
+
+- name: "대출·신용"
+  slug: "loans-credit"
+  url: "/category/loans-credit/"
+  icon: "card"
+  summary: "대출 한도·금리와 신용점수 관리"

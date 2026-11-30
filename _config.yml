@@ -1,0 +1,75 @@
+# ─────────────────────────────────────────────
+#  핀노트(FinNote) — Jekyll config (Cloudflare Pages 빌드)
+# ─────────────────────────────────────────────
+
+title: "핀노트"
+tagline: "숫자로 확인하는 금융 정보"
+description: "절세·연금, 정책금융, 예적금·카드, 대출·신용을 국세청·금융위원회·금융감독원 등 공식 자료로 확인해 정리하는 금융 정보 블로그입니다."
+lang: ko-KR
+timezone: Asia/Seoul
+
+# Cloudflare Pages 주소 (루트 도메인에서 서빙되므로 baseurl 은 비워 둡니다)
+url: "https://fin-note.pages.dev"
+baseurl: ""
+
+author:
+  name: "핀노트 편집팀"
+
+# 사이트 전체 기본 이미지 (og:image) — 필요할 때 경로를 넣으세요
+# image: "/assets/img/og-default.png"
+
+# ── Google AdSense ────────────────────────────
+# adsense_client 예: "ca-pub-1234567890123456"
+# 비워 두면 광고 영역이 화면에 전혀 그려지지 않습니다(레이아웃도 그대로).
+adsense_client: ""
+adsense_slots:
+  post_top: ""        # 본문 위 광고 단위(data-ad-slot)
+  post_bottom: ""     # 본문 아래 광고 단위
+  home: ""            # 홈 하단 광고 단위
+
+# ── Google Analytics (GA4) ────────────────────
+# GA4 웹 스트림 측정 ID (G-XXXXXXXXXX). 비워 두면 스크립트를 넣지 않습니다.
+ga_measurement_id: ""
+
+# ── Google Search Console 소유권 확인 ─────────
+# HTML 메타태그 방식의 content 값만 넣습니다.
+# (head.html 에서 한 번만 출력되어 jekyll-seo-tag 와 중복되지 않습니다)
+google_site_verification: ""
+
+# ── 빌드 설정 ─────────────────────────────────
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    css_class: "highlight"
+
+permalink: /posts/:title/
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+
+feed:
+  posts_limit: 20
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "page"
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules

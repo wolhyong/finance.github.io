@@ -1,13 +1,75 @@
-<!DOCTYPE html>
-<html lang="ko">
-<head>
-<meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Page Title</title>
-    <link rel="stylesheet" href="#">
-<head>
-<body>
-    <h1>title</h1>
-</body>
-</html>
+---
+layout: default
+description: "ISA·연금저축 세액공제, 청년미래적금 같은 정책금융, 예적금 금리와 대출 한도를 국세청·금융위원회·금융감독원 공식 자료로 확인해 정리하는 금융 정보 블로그입니다."
+---
+<section class="hero">
+  <div class="wrapper hero__inner">
+    <p class="hero__eyebrow">금융 정보, 출처부터</p>
+    <h1 class="hero__title">한도와 세율,<br><span class="hero__accent">확인하고</span> 움직입니다</h1>
+    <p class="hero__desc">
+      절세·연금, 정책금융, 예적금·카드, 대출·신용을
+      법령 원문과 관계 기관 공식 자료로 확인해 숫자와 조건을 그대로 정리합니다.
+    </p>
+    <div class="hero__tiles">
+      {%- for c in site.data.categories %}
+      <a class="tile" href="{{ c.url | relative_url }}">
+        <span class="tile__icon">{% include icon.html name=c.icon size="22" %}</span>
+        <span class="tile__name">{{ c.name }}</span>
+        <span class="tile__summary">{{ c.summary }}</span>
+        <span class="tile__count">{{ site.categories[c.name] | size }}편</span>
+      </a>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="latest">
+  <div class="wrapper">
+    <div class="latest__head">
+      <h2 class="section-title">최신 글</h2>
+      <div class="filters" role="group" aria-label="카테고리 필터">
+        <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">전체</button>
+        {%- for c in site.data.categories %}
+        <button type="button" class="filter" data-filter="{{ c.name }}" aria-pressed="false">{{ c.name }}</button>
+        {%- endfor %}
+      </div>
+    </div>
+
+    {%- if site.posts.size > 0 %}
+    <div class="card-grid" id="post-grid">
+      {%- for post in site.posts %}
+      {% include post-card.html post=post %}
+      {%- endfor %}
+    </div>
+    <p class="empty" id="post-empty" hidden>이 카테고리의 글을 준비하고 있습니다.</p>
+    {%- else %}
+    <p class="empty">첫 글을 준비하고 있습니다.</p>
+    {%- endif %}
+  </div>
+</section>
+
+{% include ad.html slot="home" %}
+
+<section class="principles">
+  <div class="wrapper">
+    <h2 class="section-title">이 블로그가 숫자를 다루는 방식</h2>
+    <ul class="principles__list">
+      <li>
+        <span class="principles__num">01</span>
+        <strong>법령과 공고를 먼저 봅니다</strong>
+        <p>조세특례제한법·소득세법 같은 법령 원문과 국세청, 금융위원회, 금융감독원, 서민금융진흥원의 공개 자료를 근거로 쓰고 글마다 출처를 남깁니다.</p>
+      </li>
+      <li>
+        <span class="principles__num">02</span>
+        <strong>한도와 시행일을 함께 적습니다</strong>
+        <p>금액은 한도·공제율·기준일을 붙여 적고, 시행 중인 제도와 국회 심의 중인 개정안을 구분합니다.</p>
+      </li>
+      <li>
+        <span class="principles__num">03</span>
+        <strong>바뀌면 고칩니다</strong>
+        <p>세법과 금융 정책은 개정됩니다. 글을 수정하면 자료 확인일을 표시하고, 잘못된 내용은 <a href="{{ '/contact/' | relative_url }}">문의</a>로 알려주세요.</p>
+      </li>
+    </ul>
+    <p class="principles__more"><a class="text-link" href="{{ '/about/' | relative_url }}">편집 원칙 자세히 보기 {% include icon.html name="arrow-right" size="16" %}</a></p>
+  </div>
+</section>
