@@ -14,7 +14,7 @@ _posts/                  글 (YYYY-MM-DD-slug.md)
 category/<slug>/         카테고리 목록 페이지
 assets/css/main.css      스킨 (딥 네이비 + 골드, 반응형)
 assets/js/main.js        모바일 메뉴 · 카테고리 필터 · 자동 목차 · 표 스크롤 · 맨 위로
-about/privacy/disclaimer/contact   애드센스 승인용 필수 페이지
+about/privacy/disclaimer   애드센스 승인용 필수 페이지
 ```
 
 ## 로컬 빌드
