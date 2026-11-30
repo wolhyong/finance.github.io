@@ -29,7 +29,7 @@ adsense_slots:
 
 # ── Google Analytics (GA4) ────────────────────
 # GA4 웹 스트림 측정 ID (G-XXXXXXXXXX). 비워 두면 스크립트를 넣지 않습니다.
-ga_measurement_id: ""
+ga_measurement_id: "G-4KT97CKPWH"
 
 # ── Google Search Console 소유권 확인 ─────────
 # HTML 메타태그 방식의 content 값만 넣습니다.
