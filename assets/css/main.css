@@ -1201,14 +1201,16 @@ button { font: inherit; color: inherit; }
     flex-direction: column;
     align-items: stretch;
     gap: 2px;
+    max-height: calc(100vh - var(--header-h) - 24px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
     padding: 10px clamp(16px, 4vw, 28px) 16px;
-    background: rgba(255, 255, 255, .99);
-    backdrop-filter: blur(12px);
+    background: #ffffff;
     border-bottom: 1px solid var(--c-line);
     box-shadow: 0 18px 30px -24px rgba(15, 30, 51, .5);
   }
   .site-nav.is-open { display: flex; }
-  .site-nav a { padding: 12px 14px; border-radius: var(--radius-sm); font-size: .98rem; }
+  .site-nav a { padding: 11px 14px; border-radius: var(--radius-sm); font-size: .96rem; }
   .site-header__inner { position: relative; }
 
   .hero__title br { display: none; }
