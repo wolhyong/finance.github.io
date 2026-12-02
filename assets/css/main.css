@@ -1222,7 +1222,7 @@ button { font: inherit; color: inherit; }
   .prose table { min-width: 100%; font-size: .86rem; }
   .prose thead th { white-space: normal; }
   .prose thead th,
-  .prose tbody td { padding: 9px 10px; }
+  .prose tbody td { padding: 9px 10px; word-break: keep-all; }
 }
 
 /* ---------- Motion preferences ---------- */
