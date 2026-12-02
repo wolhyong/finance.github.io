@@ -1217,6 +1217,12 @@ button { font: inherit; color: inherit; }
   .post-title { letter-spacing: -.025em; }
   .prose { font-size: .995rem; line-height: 1.82; }
   .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+  /* 표가 화면 폭 안에 들어오도록: 좁은 화면에서는 최소 폭을 풀고 머리글 줄바꿈 허용 */
+  .prose table { min-width: 100%; font-size: .86rem; }
+  .prose thead th { white-space: normal; }
+  .prose thead th,
+  .prose tbody td { padding: 9px 10px; }
 }
 
 /* ---------- Motion preferences ---------- */
